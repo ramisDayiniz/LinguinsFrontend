@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="9c1fcd48-d5b2-48e9-a381-a2045056fe1d" name="Frontend_Okdo_Linguins" url="http://100.70.231.67:8080/linguins-frontend/">
+        <fileTransfer rootFolder="/home/rock/linguins-frontend" accessType="SFTP" host="100.70.231.67" port="22" sshConfigId="b2d1bd35-cadc-46be-ace5-6669d7fc978b" sshConfig="rock@100.70.231.67:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" isUseSudo="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

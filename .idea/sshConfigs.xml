@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" host="100.70.231.67" id="b2d1bd35-cadc-46be-ace5-6669d7fc978b" port="22" nameFormat="DESCRIPTIVE" username="rock" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>
